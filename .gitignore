@@ -1,0 +1,6 @@
+# Build output
+myShell
+
+# Course report (contains personal data)
+Memoria_*
+*.zip
